@@ -9,6 +9,10 @@ são para instalar o GProlog no Ubuntu 14.04 e em seguida, carregar o programa.
 
 $ sudo apt-get install gprolog
 
+**********
+ Execução
+**********
+
 Após instalar, abra o gprolog.
 
 $ gprolog
